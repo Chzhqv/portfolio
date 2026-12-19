@@ -22,6 +22,6 @@ Then open <http://localhost:8080>.
 
 ## Deploy
 
-`.github/workflows/main.yml` publishes `src/` to GitHub Pages. It runs only when started by hand
-(**Actions > Deploy to GitHub Pages > Run workflow**), after **Settings > Pages > Source** is set
-to **GitHub Actions**. On a free GitHub plan, Pages needs the repository to be public.
+Live at <https://chzhqv.github.io/portfolio/>.
+
+Every push to `main` runs `.github/workflows/main.yml`, which publishes `src/` to GitHub Pages.
