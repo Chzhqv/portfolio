@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nikita Chizhikov is a Toronto software engineer building backend systems, full-stack products, and tools for AI agents.">
+    <meta name="theme-color" content="#030504">
+    <title>Nikita Chizhikov - Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%238FB39C'/%3E%3Ctext x='16' y='21.5' font-family='sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%2306130C'%3ENC%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Top panel -->
+    <div class="panel">
+        <div class="panel-left">
+            <span class="workspaces" aria-hidden="true"><b></b><i></i><i></i></span>
+            <span class="panel-app">Portfolio</span>
+        </div>
+        <div class="panel-clock" id="clock" aria-hidden="true"></div>
+        <div class="panel-right">
+            <a href="https://github.com/Chzhqv" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/nikita-chizhikov-b64b9336a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="Nikita_Chizhikov_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume" title="Resume"><i class="fas fa-file-lines"></i></a>
+        </div>
+    </div>
+
+    <div class="desktop">
+        <div class="window">
+            <!-- Header bars -->
+            <div class="headerbar headerbar-side">
+                <span class="headerbar-title">Nikita Chizhikov</span>
+            </div>
+            <div class="headerbar headerbar-main">
+                <span class="headerbar-title" id="page-title">Home</span>
+                <span class="window-controls" aria-hidden="true">
+                    <span><i class="fas fa-minus"></i></span>
+                    <span><i class="far fa-square"></i></span>
+                    <span><i class="fas fa-xmark"></i></span>
+                </span>
+            </div>
+
+            <!-- Sidebar -->
+            <nav class="sidebar" aria-label="Sections">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="#home" class="nav-row active" data-title="Home"><i class="fas fa-house"></i><span>Home</span></a></li>
+                    <li><a href="#about" class="nav-row" data-title="About"><i class="fas fa-user"></i><span>About</span></a></li>
+                    <li><a href="#experience" class="nav-row" data-title="Experience"><i class="fas fa-briefcase"></i><span>Experience</span></a></li>
+                    <li><a href="#projects" class="nav-row" data-title="Projects"><i class="fas fa-folder-open"></i><span>Projects</span></a></li>
+                    <li><a href="#skills" class="nav-row" data-title="Skills"><i class="fas fa-screwdriver-wrench"></i><span>Skills</span></a></li>
+                    <li><a href="#contact" class="nav-row" data-title="Contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+                </ul>
+                <a href="Nikita_Chizhikov_Resume.pdf" class="button sidebar-resume" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines"></i> Resume</a>
+            </nav>
+
+            <!-- Content -->
+            <main class="content" id="content">
+                <!-- HOME -->
+                <section id="home" class="page hero">
+                    <div class="clamp">
+                        <img class="avatar" src="assets/author.jpg" alt="Nikita Chizhikov" width="120" height="120">
+                        <h1>Nikita Chizhikov</h1>
+                        <p class="hero-role">Software Engineer</p>
+                        <p class="hero-summary">Toronto-based software engineer building backend systems, full-stack products, and tools for AI agents. Built literacy-platform services at Wuzzals. Now building Daemon Harness, a crash-safe multi-agent harness, and PipeLens, which maps how a codebase runs.</p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="button suggested">Contact</a>
+                            <a href="#projects" class="button">Projects</a>
+                            <a href="Nikita_Chizhikov_Resume.pdf" class="button" target="_blank" rel="noopener noreferrer">Resume</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ABOUT -->
+                <section id="about" class="page">
+                    <div class="clamp">
+                        <h2>About</h2>
+                        <div class="prose">
+                            <p>I'm a software engineer in Toronto and a Computer Programming and Analysis student at Seneca Polytechnic. At Wuzzals, I built FastAPI and PostgreSQL services for a literacy platform: writing and sentence activities, a six-dimension word-knowledge scoring engine, and a React dashboard for learner progress.</p>
+                            <p>My own projects are tools for working with AI agents and code. Daemon Harness is a TypeScript daemon that runs teams of agents from an event-sourced SQLite log, so a crash loses nothing. PipeLens maps a codebase in 3D and shows a call travelling through it.</p>
+                        </div>
+                        <div class="boxed">
+                            <div class="row"><span class="row-title">Name</span><span class="row-value">Nikita Chizhikov</span></div>
+                            <div class="row"><span class="row-title">Location</span><span class="row-value">Toronto, Canada</span></div>
+                            <div class="row"><span class="row-title">Education</span><span class="row-value">Seneca Polytechnic, Computer Programming and Analysis (Sep 2024 - Apr 2027)</span></div>
+                            <div class="row"><span class="row-title">Current</span><span class="row-value">Building Daemon Harness and PipeLens</span></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EXPERIENCE -->
+                <section id="experience" class="page">
+                    <div class="clamp">
+                        <h2>Experience</h2>
+                        <div class="boxed" id="experience-list"></div>
+                    </div>
+                </section>
+
+                <!-- PROJECTS -->
+                <section id="projects" class="page">
+                    <div class="clamp clamp-wide">
+                        <div class="group-header">
+                            <h2>Projects</h2>
+                            <div class="toggle-group" id="project-filters" role="group" aria-label="Filter projects">
+                                <button class="toggle active" data-filter="all" aria-pressed="true">All</button>
+                                <button class="toggle" data-filter="web" aria-pressed="false">Web</button>
+                                <button class="toggle" data-filter="backend" aria-pressed="false">Backend</button>
+                            </div>
+                        </div>
+                        <div class="cards" id="project-list"></div>
+                    </div>
+                </section>
+
+                <!-- SKILLS -->
+                <section id="skills" class="page">
+                    <div class="clamp">
+                        <h2>Skills</h2>
+                        <div class="boxed" id="skill-list"></div>
+                    </div>
+                </section>
+
+                <!-- CONTACT -->
+                <section id="contact" class="page">
+                    <div class="clamp">
+                        <h2>Contact</h2>
+                        <div class="boxed">
+                            <a class="row row-link" href="mailto:nikitachzhkv@gmail.com">
+                                <i class="fas fa-envelope row-icon"></i>
+                                <span class="row-text"><span class="row-title">Email</span><span class="row-subtitle">nikitachzhkv@gmail.com</span></span>
+                                <i class="fas fa-chevron-right row-go"></i>
+                            </a>
+                            <a class="row row-link" href="tel:+14374500227">
+                                <i class="fas fa-phone row-icon"></i>
+                                <span class="row-text"><span class="row-title">Phone</span><span class="row-subtitle">+1 (437) 450-0227</span></span>
+                                <i class="fas fa-chevron-right row-go"></i>
+                            </a>
+                            <a class="row row-link" href="https://www.linkedin.com/in/nikita-chizhikov-b64b9336a/" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-linkedin row-icon"></i>
+                                <span class="row-text"><span class="row-title">LinkedIn</span><span class="row-subtitle">nikita-chizhikov</span></span>
+                                <i class="fas fa-arrow-up-right-from-square row-go"></i>
+                            </a>
+                            <a class="row row-link" href="https://github.com/Chzhqv" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github row-icon"></i>
+                                <span class="row-text"><span class="row-title">GitHub</span><span class="row-subtitle">Chzhqv</span></span>
+                                <i class="fas fa-arrow-up-right-from-square row-go"></i>
+                            </a>
+                            <div class="row">
+                                <i class="fas fa-location-dot row-icon"></i>
+                                <span class="row-text"><span class="row-title">Location</span><span class="row-subtitle">Toronto, Canada</span></span>
+                            </div>
+                        </div>
+                        <p class="footer-note">&copy; 2026 Nikita Chizhikov</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
